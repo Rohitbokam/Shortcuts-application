@@ -1,0 +1,6 @@
+{
+  "name": "Shortcuts",
+  "description": "An automation and shortcuts tool for Android that executes custom chains of actions on device event triggers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
